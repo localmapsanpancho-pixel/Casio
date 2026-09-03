@@ -354,7 +354,8 @@ html {
 .instagram-embed-card {
     width: 100%;
     min-height: 580px;
-    overflow: hidden;
+    overflow-x: auto;
+    overflow-y: hidden;
     background: #ffffff;
     border-radius: 24px;
     box-shadow: 0 18px 50px rgba(0, 0, 0, 0.08);
@@ -369,11 +370,15 @@ html {
 .instagram-embed-card blockquote {
     margin: 0;
     padding: 0;
-    min-height: 100%;
+    min-height: 580px;
+    width: 100%;
 }
 
 .instagram-embed-card blockquote a {
-    display: none !important;
+    display: block;
+    padding: 1rem;
+    color: var(--text-primary);
+    text-align: center;
 }
 
 .instagram-embed-card iframe {
@@ -393,8 +398,21 @@ html {
 }
 
 @media (max-width: 640px) {
+    .instagram-card {
+        padding: 1.25rem;
+        border-radius: 18px;
+    }
+
     .instagram-grid {
         grid-template-columns: 1fr;
+    }
+
+    .instagram-embed-card {
+        min-height: 540px;
+    }
+
+    .instagram-embed-card blockquote {
+        min-height: 540px;
     }
 }
 
