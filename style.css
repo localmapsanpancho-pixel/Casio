@@ -1061,3 +1061,12 @@ html {
     transform: translateY(0);
 }
 /* Cache bust 1778833361 */
+/* SoundCloud embed */
+.soundcloud-embed {
+    max-width: 800px;
+    margin: 2rem auto 1rem;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.soundcloud-embed iframe { display: block; }
+.soundcloud-link { text-align: center; margin-top: 1rem; }
